@@ -1,5 +1,7 @@
 # MintClip
 
+> **AI-generated:** This project was written with Claude Sonnet 5.5 (Anthropic), directed and tested by me.
+
 A small clipboard history manager for **Linux Mint (Cinnamon, X11)**. It keeps a searchable
 history of the text and images you copy, lives in the system tray, and opens with a global shortcut.
 
